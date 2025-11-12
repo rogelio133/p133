@@ -136,6 +136,7 @@ function renderResults(results, pagination) {
                                        
                                         <td>${result.name}</td>
                                         <td>${result.userName}</td>
+                                        <td>${result.phoneNumber}</td>
                                         <td>
                                             <button class="button" onclick="viewDetail(${result.id})">
                                                 Ver Detalle
